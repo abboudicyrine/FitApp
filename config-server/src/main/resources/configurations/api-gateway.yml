@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: nutrition-service
+              uri: lb://NUTRITION-SERVICE
+              predicates:
+                - Path=/api/nutrition/**
+
+            - id: workout-service
+              uri: lb://WORKOUT-SERVICE
+              predicates:
+                - Path=/api/workout/**
