@@ -1,4 +1,4 @@
-package com.Fit.nutrition_service;
+package com.fit.nutrition_service;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

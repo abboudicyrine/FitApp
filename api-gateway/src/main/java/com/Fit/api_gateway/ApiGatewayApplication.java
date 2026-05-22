@@ -1,4 +1,4 @@
-package com.Fit.api_gateway;
+package com.fit.api_gateway;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

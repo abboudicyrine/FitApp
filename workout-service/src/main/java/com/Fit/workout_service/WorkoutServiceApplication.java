@@ -1,4 +1,4 @@
-package com.Fit.workout_service;
+package com.fit.workout_service;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

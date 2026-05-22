@@ -1,4 +1,4 @@
-package com.Fit.eureka_server;
+package com.fit.eureka_server;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
